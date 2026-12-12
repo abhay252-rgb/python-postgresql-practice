@@ -14,7 +14,11 @@ load_dotenv()
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("employee_api")
 
-app = FastAPI()
+app = FastAPI(
+    title="Employee Management API",
+    description="Employee CRUD API with validation, pagination and tests.",
+    version="1.0.0",
+)
 
 @app.exception_handler(psycopg.OperationalError)
 async def database_unavailable(request: Request, exc: psycopg.OperationalError):
