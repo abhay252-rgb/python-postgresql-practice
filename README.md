@@ -2,6 +2,8 @@
 
 A small REST API for managing employees and their departments, built with FastAPI and PostgreSQL.
 
+![API docs](docs/api-docs.png)
+
 I started this as a basic CRUD practice project and then spent time making it behave like a real backend: checking every input, returning proper error codes, adding pagination, putting rules in the database itself, and covering it with automated tests.
 
 ## What it can do
